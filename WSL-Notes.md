@@ -21,5 +21,11 @@ cmd
 ### WSL windows task scheduler user startup
 ```
 cmd
-/C wsl wsl --exec dbus-launch true
+/C wsl --exec dbus-launch true
+```
+
+### WSL shutdown
+```
+cmd
+/C wsl --shutdown
 ```
