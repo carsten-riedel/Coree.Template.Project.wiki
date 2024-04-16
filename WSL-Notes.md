@@ -6,6 +6,13 @@ sudo apt -y install ./google-chrome-stable_current_amd64.deb
 setsid google-chrome &>/dev/null
 ```
 
+### Change versions
+```
+wsl --list --verbose
+wsl --set-default Ubuntu-22.04
+```
+
+
 ### WSL orginal Image tar download
 ```
 curl.exe -L -o ubuntu-2004.appx https://aka.ms/wslubuntu2004
