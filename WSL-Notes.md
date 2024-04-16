@@ -17,3 +17,6 @@ curl.exe -L -o ubuntu-2204.appx https://aka.ms/wslubuntu2204
 cmd
 /C wsl bash -c "nohup bash -c 'while true; do sleep 1h; done &' &>/dev/null"
 ```
+
+### WSL windows task scheduler user startup
+/C wsl wsl --exec dbus-launch true
