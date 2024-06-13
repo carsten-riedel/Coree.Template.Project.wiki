@@ -36,3 +36,11 @@ cmd
 cmd
 /C wsl --shutdown
 ```
+
+### Allow inbound WSL on Host
+```
+powershell
+New-NetFirewallRule -DisplayName "WSL" -Direction Inbound  -InterfaceAlias "vEthernet (WSL)"  -Action Allow
+New-NetFirewallRule -DisplayName "WSL" -Direction Inbound -InterfaceAlias "vEthernet (WSL)" -Protocol TCP -LocalPort 80,443,5000,5001,8080,8443,3128 -Action Allow
+
+```
